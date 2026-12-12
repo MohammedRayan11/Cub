@@ -9,7 +9,7 @@ index.html        Page markup
 css/style.css     All styles
 js/main.js        Navigation and page interactions
 js/shop.js        Product catalogue, cart and WhatsApp ordering
-images/           Product photos (p1w, p2 ... p10) and images/flags/ country flags
+images/           Product photos (p1w, p2 ... p10), hero images and images/flags/ country flags
 ```
 
 ## Run locally
