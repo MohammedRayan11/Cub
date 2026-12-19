@@ -1,0 +1,26 @@
+:root{--le:url(../images/logo/emblem.png);--lw:url(../images/logo/wordmark.png);--are:0.4643;--aww:5.9400}
+.site-nav .logo{--nh:56px}
+.nl{display:flex;align-items:center;gap:calc(var(--nh)*.27);height:var(--nh)}
+.ne,.nw{display:block;flex:none;background:var(--sh) 130% 0/260% 100% no-repeat,var(--gl);animation:gsh 7s 5s linear infinite}
+.ne{height:var(--nh);width:calc(var(--nh)*var(--are));-webkit-mask:var(--le) 0 0/100% 100% no-repeat;mask:var(--le) 0 0/100% 100% no-repeat}
+.nt{display:flex;flex-direction:column;gap:calc(var(--nh)*.14)}
+.nw{height:calc(var(--nh)*.36);width:calc(var(--nh)*.36*var(--aww));-webkit-mask:var(--lw) 0 0/100% 100% no-repeat;mask:var(--lw) 0 0/100% 100% no-repeat}
+.nt em{display:block;width:calc(var(--nh)*.36*var(--aww));font:600 max(8px,calc(var(--nh)*.165))/1 var(--serif);font-style:normal;letter-spacing:.13em;text-transform:uppercase;text-align:justify;text-align-last:justify;white-space:nowrap;color:#E9CE92;opacity:.92;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+@media(max-width:600px){.site-nav .logo{--nh:46px}}
+@media(prefers-reduced-motion:reduce){.ne,.nw{animation:none!important}}
+
+/* Instagram follow section */
+.fol .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,84px);align-items:center}
+.fol .eyebrow{margin-bottom:18px}
+.fol h3{font-size:1.45rem;color:var(--amber2);margin:22px 0 14px}
+.fol .sub strong{font-weight:600;color:var(--ink)}
+.fol .sub a{color:var(--amber2);font-weight:600;text-decoration:underline;text-decoration-color:rgba(176,141,79,.5);text-underline-offset:4px}
+.fol .sub a:hover{color:var(--ink)}
+.fol .fol-cta{margin-top:28px}
+.fol .btn svg{width:20px;height:20px;vertical-align:-4px;margin-right:10px}
+.fol .qrc{justify-self:center;width:min(100%,360px);text-align:center}
+.fol .qrc a{display:block;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 26px 54px -30px rgba(42,34,24,.5);transition:transform .3s,border-color .3s,box-shadow .3s}
+.fol .qrc a:hover{transform:translateY(-4px);border-color:var(--amber);box-shadow:0 32px 60px -30px rgba(42,34,24,.55)}
+.fol .qrc img{display:block;width:100%;height:auto}
+.fol .qrc small{display:block;margin-top:18px;font:600 .72rem var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--amber2)}
+@media(max-width:800px){.fol .wrap{grid-template-columns:1fr}.fol .qrc{width:min(100%,300px);justify-self:start}}

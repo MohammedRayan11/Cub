@@ -1,27 +1,48 @@
-# DA OUD by CubiGo Exports
+# Cubigo Exports / DA OUD
 
-Website for DA OUD by CubiGo Exports: oud, bakhoor, attars and Arabian fragrance exporters.
-Plain static site. There is no build step.
+Website for **Cubigo Exports** — Oud, Bakhoor & Arabian Fragrance Exporters (DA OUD).
+A static site: no build step, no dependencies.
 
 ## Structure
 
 ```
-index.html       page markup (all sections, including the Instagram follow section #follow)
-css/style.css    all styles
-js/main.js       navigation, product catalogue and product pages, loader
-images/          every photo, logo and the Instagram QR code
+index.html          page markup
+css/
+  style.css         main styles
+  logo.css          logo lockups and loader logo
+  nav-logo.css      nav logo and Instagram follow section
+  hero.css          light hero overrides
+js/
+  main.js           nav, hero effects, animations, enquiry form
+  shop.js           products, cart and wishlist
+  loader.js         page loader
+images/
+  hero/             hero backgrounds (landscape + portrait)
+  products/         product photos
+  services/         service cards
+  gallery/          gallery photos
+  logo/             logo artwork
+  flags/            export-country flags
+  favicon.png, instagram-qr.png
 ```
 
-## Hosting on GitHub Pages
+## Run locally
 
-Repository Settings, then Pages, then "Deploy from a branch", branch `main`, folder `/ (root)`.
+Open `index.html` in a browser, or serve the folder:
 
-## Editing
+```
+python3 -m http.server 8000
+```
 
-- Product photos are listed by name in `js/main.js` (the `_IMG` list at the top). To swap a photo,
-  replace the file in `images/` with one of the same name, or change the path in that list.
-- Instagram: the link and QR code are in the `#follow` section of `index.html`
-  (`images/instagram-qr.png`) and in the Registered Office social icons.
-- Fonts load from Google Fonts. Open the site through GitHub Pages or a local server
-  (for example `python3 -m http.server`), not by double-clicking `index.html`,
-  so the logo images load correctly.
+Then visit http://localhost:8000.
+
+## Deploy
+
+Works on any static host. For GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
+
+## Notes
+
+- Fonts load from Google Fonts (Cormorant Garamond, Manrope, Instrument Sans).
+- Enquiry form opens the visitor's email app addressed to sales@cubigoexports.com.
+- Cart and wishlist are stored in the visitor's browser (localStorage).
+- Instagram: https://www.instagram.com/da_oud_official/

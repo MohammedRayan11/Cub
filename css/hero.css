@@ -1,0 +1,23 @@
+/* HERO: simple light version (oud still-life photo). Overrides the earlier dark luxury hero. */
+.hero{--hero-bg:#F2E3C8;color:var(--ink);--gold-l:linear-gradient(100deg,#85692E 0%,#B08D4F 30%,#8A6A2B 55%,#C29A4A 78%,#85692E 100%)}
+@media(min-width:901px),(orientation:landscape){.hero-media{top:calc(50% + 7px);bottom:auto;right:0;width:76%;height:auto;translate:0 -50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.6) 12%,#000 28%),linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.6) 12%,#000 28%),linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);mask-composite:intersect}.hero-media picture,.hero-media img{height:auto}.hero-copy{max-width:min(500px,42vw)}}
+.hero-media img{object-position:50% 50%;animation:none;transform:none}
+.hero-shade{background:linear-gradient(90deg,rgba(246,234,212,.8) 0,rgba(246,234,212,.5) 30%,rgba(246,234,212,0) 50%),linear-gradient(180deg,rgba(246,234,212,.55) 0,rgba(246,234,212,0) 20%)}
+@media(max-width:900px) and (orientation:portrait){
+.hero{--mh:min(177.8vw,1100px)}.hero-media img{object-position:50% 50%}
+.hero-shade{background:linear-gradient(180deg,rgba(246,234,212,.5) 0,rgba(246,234,212,0) 16%),linear-gradient(180deg,rgba(242,227,200,0) calc(var(--mh) - 210px),rgba(242,227,200,.72) calc(var(--mh) - 70px),var(--hero-bg) calc(var(--mh) + 10px))}}
+.hero-glow,.hero .bk{display:none}
+.hero h1{color:var(--ink);text-shadow:none}
+.hero-sub,.hero .trust{color:rgba(42,34,24,.82);text-shadow:none}
+.hero .trust li::before{background:var(--amber);box-shadow:none}
+.hero .btn.fill{box-shadow:0 10px 26px rgba(133,105,46,.3),inset 0 1px 0 rgba(255,255,255,.45)}
+.hero .btn.glass{color:var(--ink);border-color:rgba(42,34,24,.4);background:rgba(255,254,250,.4)}
+.hero .btn.glass:hover{background:rgba(255,254,250,.8);border-color:var(--amber2)}
+.hl{--gl:var(--br);filter:drop-shadow(0 2px 14px rgba(255,248,232,.55))}
+/* nav sits on the light hero: light + dark text until scrolled, then the existing dark glass */
+.site-nav:not(.solid):not(.mo){--gl:var(--br);color:var(--ink);background:linear-gradient(180deg,rgba(246,234,212,.85) 0,rgba(246,234,212,.45) 62%,rgba(246,234,212,0) 100%) border-box}
+.site-nav:not(.solid):not(.mo) .menu>a:not(.btn),.site-nav:not(.solid):not(.mo) .menu>.dd>a{color:var(--ink);opacity:.92}
+.site-nav:not(.solid):not(.mo) .menu>a:not(.btn):hover,.site-nav:not(.solid):not(.mo) .menu>.dd:hover>a{color:var(--amber2);opacity:1}
+.site-nav:not(.solid):not(.mo) .burger{border-color:var(--line);color:var(--ink);background:rgba(255,254,250,.5)}
+.site-nav:not(.solid):not(.mo) .nt em{color:#6B4420;text-shadow:none}
+.site-nav:not(.solid):not(.mo) .logo{filter:none}
