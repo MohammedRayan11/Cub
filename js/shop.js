@@ -7,11 +7,11 @@ sz:[['1 gm',1],['12 gm (Tola)',12]],p:[
 ['Jura','Indian agarwood (oud) chips in the Jura grade, for slow burning at home.',250,'Jura','India','On request'],
 ['Solla','Indian agarwood (oud) chips in the Solla grade, for slow burning at home.',140,'Solla','India','On request'],
 ['Muri','Indian agarwood (oud) chips in the Muri grade, for slow burning at home.',150,'Muri','India','On request']]},
-{id:'oud-oil',n:'Oud oil',im:['p6','p8','p10'],sp:['Strength','Distilled from','Longevity'],u:'Dab a drop on pulse points or clothing. A little goes a long way; the scent deepens over the first hour.',
+{id:'oud-oil',n:'Oud oil',im:['p6','p8','p10'],sp:['Strength','Distilled from'],u:'Dab a drop on pulse points or clothing. A little goes a long way; the scent deepens over the first hour.',
 sz:[['3 ml',1],['6 ml',2],['12 ml',4]],p:[
-['Classic Dehn Al Oud','Steam-distilled, deep and woody. Our everyday pure oud oil.',750,'Pure','Assam agarwood','12 h+',{4:2250}],
-['Forest Oud','Deep, earthy and woody, with the wild character of forest agarwood.',2910,'Pure','Forest agarwood','14 h+'],
-['Dehn Al Oud (Assam)','Pure Assam agarwood oil. Warm, resinous and richly woody.',3750,'Pure','Assam agarwood','14 h+']]},
+['Classic Dehn Al Oud','Steam-distilled, deep and woody. Our everyday pure oud oil.',750,'Pure','Assam agarwood','',{4:2250}],
+['Forest Oud','Deep, earthy and woody, with the wild character of forest agarwood.',2910,'Pure','Forest agarwood',''],
+['Dehn Al Oud (Assam)','Pure Assam agarwood oil. Warm, resinous and richly woody.',3750,'Pure','Assam agarwood','']]},
 {id:'attars',n:'Attars',im:['p8','p4','p6'],sp:['Type','Key notes','Base'],u:'Alcohol-free. Apply to wrists, neck and clothing. Layer with oud oil for a stronger trail.',
 sz:[['3 ml',1],['6 ml',2],['12 ml',4]],p:[
 ['Oud Mukhallat','Layered blend of oud, musk, saffron and amber.',600,'Mukhallat','Oud, saffron, amber','Sandalwood oil'],
