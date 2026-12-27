@@ -1,11 +1,11 @@
-const _IMG={"raw-black": "images/img-46.jpg", "raw-mini": "images/img-47.jpg", "raw-straight": "images/img-48.jpg", "p8": "images/img-08.jpg", "raw-powder": "images/img-49.jpg", "p4": "images/img-10.jpg", "p7": "images/img-25.jpg", "oud-everyday": "images/img-34.jpg", "p1w": "images/img-35.jpg", "p10": "images/img-24.jpg", "raw-frankincense": "images/img-36.jpg", "p3": "images/img-23.jpg", "raw-chunks": "images/img-50.jpg", "p2": "images/img-07.jpg", "p5": "images/img-38.jpg", "oud-hindi": "images/img-39.jpg", "p6": "images/img-21.jpg", "p9": "images/img-22.jpg", "oud-thai": "images/img-40.jpg", "oil-classic": "images/img-41.jpg", "oil-forest": "images/img-42.jpg", "oil-assam": "images/img-43.jpg", "attar-mukhallat": "images/img-09.jpg", "attar-shamama": "images/img-44.jpg", "attar-kasturi": "images/img-45.jpg"};
+const _IMG={"raw-black": "images/img-46.jpg", "raw-mini": "images/img-47.jpg", "raw-straight": "images/img-48.jpg", "p8": "images/img-08.jpg", "raw-powder": "images/img-49.jpg", "p4": "images/img-10.jpg", "p7": "images/img-25.jpg", "oud-everyday": "images/oud-jura.jpg", "p1w": "images/img-35.jpg", "p10": "images/img-24.jpg", "raw-frankincense": "images/img-36.jpg", "p3": "images/img-23.jpg", "raw-chunks": "images/img-50.jpg", "p2": "images/img-07.jpg", "p5": "images/img-38.jpg", "oud-hindi": "images/img-39.jpg", "p6": "images/img-21.jpg", "p9": "images/img-22.jpg", "oud-thai": "images/img-40.jpg", "oil-classic": "images/img-41.jpg", "oil-forest": "images/img-42.jpg", "oil-assam": "images/img-43.jpg", "attar-mukhallat": "images/img-09.jpg", "attar-shamama": "images/img-44.jpg", "attar-kasturi": "images/img-45.jpg"};
 (()=>{
 const WA='919986916241',CUR='₹'; // WhatsApp number for orders (country code + number)
 const C=[
 {id:'oud-chips',n:'Oud Chips',im:['p9','p2','p10'],sp:['Grade','Origin','Burn time'],u:'Place a small chip on an electric or charcoal burner and let the smoke rise slowly. Keep chips in a sealed tin away from sunlight.',
 sz:[['1 gm',1],['12 gm (Tola)',12]],p:[
 ['Jura','Indian agarwood (oud) chips in the Jura grade, for slow burning at home.',250,'Jura','India','On request'],
-['Solla','Indian agarwood (oud) chips in the Solla grade, for slow burning at home.',140,'Solla','India','On request'],
+['Salla','Indian agarwood (oud) chips in the Salla grade, for slow burning at home.',140,'Salla','India','On request'],
 ['Muri','Indian agarwood (oud) chips in the Muri grade, for slow burning at home.',150,'Muri','India','On request']]},
 {id:'oud-oil',n:'Oud Oil',im:['p6','p8','p10'],sp:['Strength','Distilled from'],u:'Dab a drop on pulse points or clothing. A little goes a long way; the scent deepens over the first hour.',
 sz:[['3 ml',1],['6 ml',2],['12 ml',4]],p:[
