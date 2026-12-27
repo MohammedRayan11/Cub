@@ -805,3 +805,12 @@ body:has(#pd.on) .site-nav{position:fixed;left:0;right:0;z-index:91}#pd{top:calc
 #up{position:fixed;right:22px;bottom:calc(152px + env(safe-area-inset-bottom,0px));z-index:95;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#2A2016;border:1px solid #C9A45C;color:#E9CE92;box-shadow:0 8px 22px rgba(42,34,24,.35);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}
 #up.on{opacity:1;visibility:visible;transform:none}
 #up svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hs-bwrap{position:relative}
+#best-selling .hs-marq{overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+#best-selling .hs-marq::-webkit-scrollbar{display:none}
+#best-selling .hs-marq .hs-track{animation:none;width:max-content;overflow:visible}
+#best-selling .hs-marq .hs-card{animation:none}
+#best-selling .hs-marq .hs-card:hover .hs-media{transform:scale(1.03)}
+#best-selling .hs-bwrap .hs-nav{display:grid;opacity:1;top:40%;z-index:4}
+#best-selling .hs-bwrap .hs-nav.prev{left:10px}
+#best-selling .hs-bwrap .hs-nav.next{right:10px}
