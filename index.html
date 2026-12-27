@@ -144,5 +144,20 @@
 
 
 <script id="fx-js" src="js/effects.js"></script>
+<a id="up" href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<script>
+(function(){
+var up=document.getElementById('up'),pd=document.getElementById('pd');
+function show(){var open=pd&&pd.classList.contains('on');up.classList.toggle('on',open?pd.scrollTop>300:window.scrollY>window.innerHeight*.8)}
+document.addEventListener('scroll',show,true);
+window.addEventListener('hashchange',function(){setTimeout(show,100)});
+up.addEventListener('click',function(e){
+e.preventDefault();
+if(pd&&pd.classList.contains('on'))location.hash='home';
+setTimeout(function(){window.scrollTo({top:0,behavior:'smooth'})},60);
+});
+show();
+})();
+</script>
 </body>
 </html>
