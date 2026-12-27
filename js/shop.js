@@ -123,6 +123,28 @@ const one=BEST.map((r,i)=>card(r).replace(`background-image:url(${_IMG[r[1]]})`,
 t.innerHTML=`<div class="hs-grp">${g}</div><div class="hs-grp" aria-hidden="true">${g}</div>`;
 t.querySelectorAll('.hs-grp[aria-hidden] a,.hs-grp[aria-hidden] button').forEach(e=>e.tabIndex=-1)}
 
+{const t=$('#hs-best'),car=t.parentElement,box=document.createElement('div');
+box.className='hs-bwrap';car.before(box);box.append(car);
+box.insertAdjacentHTML('beforeend',`<button type="button" class="hs-nav prev" aria-label="Scroll left">${IC.prev}</button><button type="button" class="hs-nav next" aria-label="Scroll right">${IC.next}</button>`);
+const auto=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+let pos=0,last=0,hold=0,over=false,touch=false,ready=false;
+const half=()=>t.scrollWidth/2;
+const wrap=()=>{if(!auto)return;const h=half(),x=car.scrollLeft;if(x<h*.25){car.scrollLeft=x+h;pos=car.scrollLeft}else if(x>h*1.25){car.scrollLeft=x-h;pos=car.scrollLeft}};
+const pause=ms=>{hold=Math.max(hold,performance.now()+ms)};
+function tick(now){const dt=Math.min(now-last,50);last=now;const h=half();
+if(auto&&h){if(!ready){car.scrollLeft=pos=h*.5;ready=true}
+if(!over&&!touch&&now>hold){wrap();pos+=h/60000*dt;car.scrollLeft=pos}}
+requestAnimationFrame(tick)}
+car.addEventListener('scroll',()=>{if(Math.abs(car.scrollLeft-pos)>2){pos=car.scrollLeft;pause(1200);const h=half();if(pos<h*.1||pos>h*1.35)wrap()}},{passive:true});
+car.addEventListener('touchstart',()=>{touch=true},{passive:true});
+['touchend','touchcancel'].forEach(e=>car.addEventListener(e,()=>{touch=false;pause(1500)},{passive:true}));
+box.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')over=true});
+box.addEventListener('pointerleave',()=>{over=false});
+car.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))pause(8000)});
+const go=d=>{const c=t.querySelector('.hs-card'),step=c.offsetWidth+parseFloat(getComputedStyle(c).marginRight);wrap();pause(1800);car.scrollBy({left:d*step,behavior:auto?'smooth':'auto'})};
+const [a,b]=box.querySelectorAll('.hs-nav');a.onclick=()=>go(-1);b.onclick=()=>go(1);
+requestAnimationFrame(tick)}
+
 document.querySelectorAll('.hs-car:not(.hs-marq)').forEach(car=>{const t=car.querySelector('.hs-track');
 car.insertAdjacentHTML('beforeend',`<button type="button" class="hs-nav prev" aria-label="Previous">${IC.prev}</button><button type="button" class="hs-nav next" aria-label="Next">${IC.next}</button>`);
 const [a,b]=car.querySelectorAll('.hs-nav');
