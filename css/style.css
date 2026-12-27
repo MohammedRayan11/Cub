@@ -802,3 +802,6 @@ body:has(#pd.on) .site-nav{position:fixed;left:0;right:0;z-index:91}#pd{top:calc
 .fol .fol-txt h2{margin-bottom:8px}
 .fol .qrc{justify-self:center;width:min(100%,300px)}
 .fol .fol-txt h2::after{margin-left:auto;margin-right:auto}
+#up{position:fixed;right:22px;bottom:calc(152px + env(safe-area-inset-bottom,0px));z-index:95;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#2A2016;border:1px solid #C9A45C;color:#E9CE92;box-shadow:0 8px 22px rgba(42,34,24,.35);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}
+#up.on{opacity:1;visibility:visible;transform:none}
+#up svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
